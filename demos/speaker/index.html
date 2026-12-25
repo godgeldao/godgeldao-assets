@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rill speaker 3D page</title>
+<meta name="claude:search" content="A sample product page with realistic 3D images of an invented wireless speaker called Rill. Scrolling takes the speaker apart piece by piece, moves in on the woofer and battery, then puts it back together in a choice of four metal finishes. Also known as a scrollytelling page, exploded view or 3D landing page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="preload" as="image" href="frames/h0.webp">
+<style>
+:root{color-scheme:light;--bg:#c3c5c8;--ink:#17191c}body{font:400 18px/1.55 "Schibsted Grotesk",system-ui,sans-serif}h1,h2,.logo{font-weight:700;line-height:1.04;margin:0;letter-spacing:-.03em;text-wrap:balance}h1{font-size:clamp(38px,4.9vw,64px)}h2{font-size:clamp(31px,3.9vw,50px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:0}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:clip}
+p{margin:14px 0 0;max-width:44ch}a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#stage{position:fixed;inset:0;height:100vh;height:100svh;z-index:1;pointer-events:none;background:var(--bg)}
+#stage img,#stage canvas{position:absolute;inset:0;width:100%;height:100%}#stage img{object-fit:cover;object-position:68% 50%}#stage canvas{opacity:0;transition:opacity .4s}#stage.on canvas{opacity:1}#stage.on img{visibility:hidden}
+#tags span{position:absolute;left:0;top:0;white-space:nowrap;line-height:1;opacity:0}
+main{position:relative;z-index:2}.ch{height:190vh;height:190svh}.ch:first-child{height:150vh;height:150svh}
+.in{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:80px max(5vw,16px) 40px}
+nav{position:absolute;z-index:4;inset:0 0 auto;display:flex;align-items:center;gap:8px 26px;padding:14px max(5vw,16px)}nav a{padding:10px 0;font-weight:600;text-underline-offset:5px}.logo{margin-right:auto;text-decoration:none;font-size:20px}
+#sw{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}#sw button{font-family:inherit;font-size:16px;font-weight:600;min-height:48px;padding:0 16px 0 9px;display:flex;align-items:center;gap:10px;border-radius:10px;border:2px solid transparent;cursor:pointer;color:var(--ink)}#sw button[aria-pressed=true]{border-color:var(--ink)}#sw i{width:30px;height:30px;border-radius:6px;box-shadow:inset 0 0 0 1px #0003}
+.live .in{position:fixed;inset:0;opacity:0;pointer-events:none}.live .in.on *{pointer-events:auto}
+.btn{display:inline-flex;align-items:center;min-height:52px;margin-top:24px;padding:0 24px;border-radius:10px;font-weight:700;font-size:17px;text-decoration:none}
+.home{position:fixed;z-index:9;left:12px;bottom:12px;padding:11px 16px;border-radius:10px;background:#0c1130;color:#fff;font-weight:600;font-size:14px;text-decoration:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.in>*{max-width:min(38vw,470px)}.btn{background:var(--ink);color:#fff}.fig{font-size:clamp(46px,6vw,80px);font-weight:700;letter-spacing:-.045em;line-height:1;margin-top:24px}.fig+p{margin-top:6px}#sw button{background:#ffffff8c}#tags span{font-weight:600;font-size:15px;display:flex;align-items:center;gap:9px}#tags span::before{content:"";width:clamp(12px,2.6vw,38px);height:1.5px;background:currentColor}
+@media(max-aspect-ratio:105/100){#stage img{height:58%;object-position:68% 50%}.in{justify-content:flex-start;padding:59vh 18px 0;padding-top:59svh}.in>*{max-width:560px}p{margin-top:10px;font-size:16px;line-height:1.45}.fig{font-size:42px;margin-top:12px}.btn{margin-top:16px}#tags span{font-size:13px}#sw{gap:8px;margin-top:14px}nav{gap:8px 18px;font-size:16px}}@media(max-aspect-ratio:105/100) and (max-height:739px){.in{padding-top:46svh}#stage img{height:46%}}
+</style></head><body>
+<a class="home" href="../../index.html">Demo by Godgel Dao</a>
+<div id="stage" role="img" aria-label="A copper speaker that comes apart piece by piece as you scroll"><img src="frames/h0.webp" alt=""><canvas></canvas><div id="tags" aria-hidden="true"></div></div>
+<nav aria-label="Main"><a class="logo" href="#top">Rill</a><a href="#inside">Inside</a><a href="#colors">Finishes</a><a href="#details">Details</a></nav>
+<main id="top">
+<section class="ch"><div class="in">
+ <h1>A small speaker that fills the room</h1>
+ <p>Rill sends sound out evenly in every direction, so there’s no best seat. Scroll to take it apart.</p>
+ <a class="btn" href="#colors">Choose a finish</a>
+</div></section>
+
+<section class="ch" id="inside"><div class="in">
+ <h2>Seven parts, and you can reach all of them</h2>
+ <p>Twist the top, lift the ribbed shell, and the rest comes out as a stack. Four screws, no glue.</p>
+</div></section>
+
+<section class="ch"><div class="in">
+ <h2>The woofer points up</h2>
+ <p>It fires into the tweeter housing, which spreads the low notes sideways through the ribs.</p>
+ <p class="fig">102 mm</p><p>paper cone with a rubber surround</p>
+</div></section>
+
+<section class="ch"><div class="in">
+ <h2>A battery you can replace</h2>
+ <p>Seven standard cells sit in one tray. When they wear out, swap the tray and keep the speaker.</p>
+ <p class="fig">18 hours</p><p>at half volume, from a two-hour charge</p>
+</div></section>
+
+<section class="ch" id="colors"><div class="in">
+ <h2>Pick the one you’d leave out</h2>
+ <p>Each shell is machined aluminum with an anodized finish. The parts inside are the same in every color.</p>
+ <div id="sw" role="group" aria-label="Speaker finish"></div>
+ <p><strong>$249</strong>, with a spare shell clip and a USB-C cable.</p>
+</div></section>
+</main>
+<style>
+#details,footer{position:relative;z-index:3;background:var(--ink);color:var(--bg)}
+#details{padding:clamp(56px,8vw,110px) max(5vw,16px)}
+#details>div{max-width:1240px;margin:auto}
+dl{margin:clamp(28px,4vw,52px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px}
+dt{font-size:15px}dd{margin:0;font:700 clamp(24px,3vw,38px)/1.1 "Schibsted Grotesk",system-ui,sans-serif;letter-spacing:-.03em}
+footer{padding:22px max(5vw,16px) 30px;font-size:15px;border-top:1px solid color-mix(in srgb,var(--bg) 35%,transparent)}
+footer p{margin:0;max-width:70ch}
+@media(max-width:640px){dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}}
+</style>
+<section id="details"><div>
+ <h2>The details</h2>
+ <dl>
+ <div><dd>1.4 kg</dd><dt>Weight</dt></div><div><dd>168 mm</dd><dt>Height</dt></div><div><dd>40 W</dd><dt>Amplifier</dt></div>
+ <div><dd>IP54</dd><dt>Dust and splash rating</dt></div><div><dd>USB-C</dd><dt>Charging</dt></div><div><dd>5 years</dd><dt>Spare parts supply</dt></div>
+ </dl></div></section>
+<footer><p>Sample page. Rill, its price and its specifications are invented for this demo.</p></footer>
+
+<script type="module">
+const $ = s => document.querySelector(s), clamp = t => Math.min(1, Math.max(0, t));
+const CFG = {"tall": 0.57, "short": 0.45, "span": 1.25, "fade": "#c3c5c8", "names": ["Volume dial", "Ribbed shell", "Tweeter", "Amplifier", "Woofer", "Battery", "Base"], "labels": {"14": [[0.8076, 0.0559], [0.8036, 0.3362], [0.7555, 0.3946], [0.7666, 0.4646], [0.7798, 0.5384], [0.7667, 0.68], [0.7971, 0.7977]], "15": [[0.804, 0.0156], [0.8003, 0.2908], [0.7531, 0.3828], [0.7639, 0.4578], [0.7767, 0.535], [0.7639, 0.6817], [0.7934, 0.8043]], "16": [[0.8004, -0.0158], [0.797, 0.2506], [0.7509, 0.3728], [0.7613, 0.4529], [0.7737, 0.5331], [0.7614, 0.6843], [0.79, 0.8106]], "17": [[0.7969, -0.0356], [0.7939, 0.2187], [0.7488, 0.3658], [0.7589, 0.4507], [0.771, 0.5332], [0.7589, 0.6879], [0.7868, 0.8165]], "18": [[0.7935, -0.0416], [0.7908, 0.1971], [0.7468, 0.3628], [0.7566, 0.4518], [0.7683, 0.536], [0.7567, 0.6927], [0.7838, 0.822]], "19": [[0.7903, -0.0348], [0.7879, 0.1873], [0.7449, 0.3643], [0.7544, 0.4565], [0.7659, 0.5415], [0.7546, 0.6987], [0.781, 0.8272]], "20": [[0.7872, -0.0223], [0.7851, 0.1896], [0.7431, 0.3705], [0.7525, 0.4649], [0.7637, 0.5497], [0.7526, 0.706], [0.7785, 0.832]], "21": [[0.7844, -0.005], [0.7824, 0.2013], [0.7415, 0.3813], [0.7506, 0.4767], [0.7616, 0.5606], [0.7509, 0.7144], [0.7762, 0.8363]], "22": [[0.7818, 0.0161], [0.78, 0.2173], [0.7401, 0.3958], [0.749, 0.4913], [0.7597, 0.5734], [0.7493, 0.7235], [0.7742, 0.8403]], "23": [[0.7796, 0.0362], [0.7778, 0.2329], [0.7388, 0.4095], [0.7475, 0.5042], [0.7581, 0.584], [0.7479, 0.7296], [0.7724, 0.8438]], "24": [[0.7776, 0.0537], [0.7759, 0.2465], [0.7376, 0.4209], [0.7463, 0.5142], [0.7567, 0.5915], [0.7467, 0.7345], [0.7708, 0.8469]], "25": [[0.7759, 0.0686], [0.7744, 0.2581], [0.7367, 0.4302], [0.7452, 0.5217], [0.7555, 0.5978], [0.7457, 0.7387], [0.7695, 0.8496]], "26": [[0.7745, 0.0809], [0.773, 0.2677], [0.7359, 0.4376], [0.7443, 0.5278], [0.7545, 0.6029], [0.7448, 0.7422], [0.7684, 0.8518]], "27": [[0.7734, 0.0906], [0.772, 0.2753], [0.7352, 0.4434], [0.7436, 0.5327], [0.7537, 0.607], [0.7441, 0.7449], [0.7675, 0.8535]], "28": [[0.7727, 0.0977], [0.7712, 0.2808], [0.7348, 0.4476], [0.7431, 0.5362], [0.7531, 0.6099], [0.7436, 0.7469], [0.7668, 0.8548]], "29": [[0.7722, 0.102], [0.7708, 0.2842], [0.7345, 0.4501], [0.7428, 0.5383], [0.7527, 0.6118], [0.7433, 0.7482], [0.7664, 0.8556]], "30": [[0.772, 0.1035], [0.7706, 0.2853], [0.7344, 0.451], [0.7427, 0.5391], [0.7526, 0.6124], [0.7432, 0.7486], [0.7663, 0.8559]], "31": [[0.7722, 0.1006], [0.7708, 0.2829], [0.7345, 0.4489], [0.7428, 0.5371], [0.7528, 0.612], [0.7433, 0.7484], [0.7664, 0.8558]], "32": [[0.7729, 0.0922], [0.7714, 0.2758], [0.7349, 0.4428], [0.7432, 0.5315], [0.7532, 0.6109], [0.7437, 0.7478], [0.7668, 0.8555]], "33": [[0.774, 0.0784], [0.7724, 0.2642], [0.7355, 0.4329], [0.7438, 0.5224], [0.7538, 0.6091], [0.7442, 0.7468], [0.7675, 0.8551]], "34": [[0.7755, 0.0593], [0.7738, 0.2481], [0.7363, 0.4193], [0.7447, 0.5099], [0.7547, 0.6066], [0.7449, 0.7454], [0.7684, 0.8544]], "35": [[0.7775, 0.0349], [0.7756, 0.2277], [0.7373, 0.4019], [0.7458, 0.494], [0.7558, 0.6035], [0.7458, 0.7437], [0.7695, 0.8536]], "36": [[0.78, 0.0051], [0.7779, 0.2028], [0.7386, 0.3809], [0.7472, 0.4747], [0.7572, 0.5997], [0.7469, 0.7416], [0.7709, 0.8526]], "37": [[0.783, -0.0304], [0.7806, 0.1734], [0.7401, 0.3561], [0.7489, 0.4521], [0.7588, 0.5953], [0.7482, 0.7392], [0.7725, 0.8514]], "38": [[0.7865, -0.0718], [0.7837, 0.1392], [0.7419, 0.3275], [0.7508, 0.4261], [0.7607, 0.5902], [0.7497, 0.7364], [0.7744, 0.85]], "39": [[0.7907, -0.1197], [0.7875, 0.0999], [0.744, 0.2949], [0.7531, 0.3965], [0.7628, 0.5845], [0.7515, 0.7332], [0.7766, 0.8484]], "40": [[0.7956, -0.1747], [0.7918, 0.0553], [0.7465, 0.2581], [0.7558, 0.3633], [0.7653, 0.5782], [0.7534, 0.7297], [0.7789, 0.8466]], "41": [[0.8013, -0.2374], [0.7969, 0.0048], [0.7493, 0.2168], [0.7588, 0.3263], [0.768, 0.5713], [0.7556, 0.7259], [0.7816, 0.8447]], "42": [[0.8079, -0.3088], [0.8027, -0.052], [0.7526, 0.1708], [0.7623, 0.2852], [0.771, 0.5637], [0.758, 0.7217], [0.7846, 0.8425]], "43": [[0.8156, -0.3901], [0.8094, -0.116], [0.7563, 0.1196], [0.7663, 0.2397], [0.7744, 0.5556], [0.7606, 0.7173], [0.7878, 0.8403]], "44": [[0.8246, -0.4828], [0.8172, -0.188], [0.7605, 0.0627], [0.7708, 0.1896], [0.778, 0.5468], [0.7635, 0.7126], [0.7913, 0.8379]], "45": [[0.8351, -0.5887], [0.8261, -0.269], [0.7654, -0.0004], [0.776, 0.1344], [0.7821, 0.5375], [0.7666, 0.7076], [0.7951, 0.8354]], "46": [[0.8474, -0.7101], [0.8364, -0.3602], [0.771, -0.0704], [0.7818, 0.0736], [0.7865, 0.5277], [0.77, 0.7024], [0.7992, 0.8328]]}, "colors": [["copper", "Copper", "#b5693f"], ["graphite", "Graphite", "#45474c"], ["silver", "Silver", "#e2e4e6"], ["blue", "Deep blue", "#2f4f80"]]};
+const still = matchMedia('(prefers-reduced-motion:reduce)').matches, stage = $('#stage'), cv = $('#stage canvas'), ctx = cv.getContext('2d'), chapters = [...document.querySelectorAll('.ch')];
+const LAST = 120, STEP = 30, frames = {}, tint = {};
+let W, H, dpr, tall, want = 0, shown = 0, last = 0, busy = false, color = null, was = null, mix = 1;
+
+const load = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => (i.decode ? i.decode() : Promise.resolve()).then(() => ok(i), () => ok(i)); i.onerror = no; i.src = src; });
+const PACKS = 6;
+// nearest frame that has arrived, so the page works from the first second
+const near = n => { for (let d = 0; d <= LAST; d++) { if (frames[n - d]) return frames[n - d]; if (frames[n + d]) return frames[n + d]; } };
+function paint(img, a) {
+  if (!img || a <= 0) return;
+  const ih = img.naturalHeight, iw = img.naturalWidth, box = tall ? H * (CFG.short && H < 740 ? CFG.short : CFG.tall) : H, k = Math.max(box / ih, W * (tall ? CFG.span : 1) / iw), w = iw * k, h = ih * k;
+  const x = Math.min(0, Math.max(W - w, W * (tall ? .5 : W / H < 1.6 ? .69 : .675) - w * .675)), y = tall ? 0 : (H - h) * .5;
+  ctx.globalAlpha = a; ctx.drawImage(img, x, y, w, h); ctx.globalAlpha = 1; view = [x, y, w, h];
+}
+let view = [0, 0, 1, 1];
+const BLEND = .55, smoother = t => t * t * (3 - 2 * t);
+function draw() {
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.imageSmoothingQuality = 'high';
+  const f = shown * STEP, a = Math.floor(f + 1e-4), t = smoother(clamp((f - a - .5) / BLEND + .5));
+  if (tall) ctx.clearRect(0, 0, W, H);
+  const put = (n, al) => { if (n === LAST && (color || was)) { paint(was ? tint[was] : near(n), al); if (color !== was) paint(color ? tint[color] : near(n), al * mix); } else paint(near(n), al); };
+  put(Math.min(LAST, a), 1); if (t > .004 && a < LAST) put(a + 1, t);
+  if (tall && CFG.fade) { const b = view[3], g = ctx.createLinearGradient(0, b - 60, 0, b); g.addColorStop(0, CFG.fade + '00'); g.addColorStop(1, CFG.fade); ctx.fillStyle = g; ctx.fillRect(0, b - 60, W, 61); }
+  const on = clamp(1 - Math.abs(shown - 1) * 3.4), i = Math.min(45, Math.max(14, Math.floor(f))), u = clamp(f - i), A = CFG.labels[i], B = CFG.labels[i + 1];
+  tags.forEach((el, n) => { el.style.opacity = on; if (!on) return; const x = view[0] + view[2] * (A[n][0] + (B[n][0] - A[n][0]) * u), y = view[1] + view[3] * (A[n][1] + (B[n][1] - A[n][1]) * u); el.style.transform = `translate(${Math.min(W - el.offsetWidth - 10, x + 6)}px,${y}px) translateY(-50%)`; });
+}
+// text fades in place, so nothing slides across the picture while it moves
+const texts = chapters.map(c => c.querySelector('.in')); document.body.classList.add('live');
+const words = () => texts.forEach((el, i) => { const o = clamp(1.25 - Math.abs(shown - i) * 3.1); el.style.opacity = o; el.classList.toggle('on', o > .6); });
+document.querySelector('main').addEventListener('focusin', e => { const i = texts.findIndex(t => t.contains(e.target)); if (i >= 0 && Math.abs(want - i) > .3) scrollTo({ top: chapters[i].offsetTop + H * .2, behavior: 'instant' }); });
+const tags = CFG.names.map(n => { const s = document.createElement('span'); s.textContent = n; $('#tags').append(s); return s; });
+const wake = () => { if (!busy) { busy = true; requestAnimationFrame(tick); } };
+function tick(now) {
+  busy = false; const dt = Math.min(.05, (now - last) / 1000 || .016); last = now;
+  const goal = still ? Math.round(want) : Math.round(want * STEP) / STEP; shown = still ? goal : shown + (goal - shown) * (1 - Math.exp(-6.5 * dt));
+  if (Math.abs(goal - shown) < .0006) shown = goal;
+  if (mix < 1) { mix = still ? 1 : Math.min(1, mix + dt / .45); if (mix === 1) was = color; }
+  draw(); words(); if (shown !== goal || mix < 1) wake();
+}
+function scrolled() { let n = 0; for (let i = 1; i < chapters.length; i++) n += clamp((scrollY - chapters[i].offsetTop + H) / (H * .97)); want = n; wake(); }
+function size() { W = stage.clientWidth; H = stage.clientHeight; tall = W / H < 1.05; dpr = Math.min(devicePixelRatio || 1, 2); cv.width = W * dpr; cv.height = H * dpr; scrolled(); wake(); }
+const ro = new ResizeObserver(size); ro.observe(stage); addEventListener('scroll', scrolled, { passive: true });
+
+$('#sw').innerHTML = CFG.colors.map(([id, n, c], i) => `<button type="button" id="c-${id}" aria-pressed="${!i}"><i style="background:${c}"></i>${n}</button>`).join('');
+$('#sw').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return; [...$('#sw').children].forEach(x => x.setAttribute('aria-pressed', x === b));
+  const id = b.id.slice(2), next = id === CFG.colors[0][0] ? null : id;
+  if (next && !tint[next]) { try { tint[next] = await load(`frames/h4_${next}.webp`); } catch { return; } }
+  if (b.getAttribute('aria-pressed') !== 'true' || next === color) return;
+  was = color; color = next; mix = 0; wake();
+});
+// the sharp stops first, then the motion in packs: a rough pass, then finer and finer
+(async () => {
+  const stop = async k => { try { frames[k * STEP] = await load(`frames/h${k}.webp`); wake(); } catch {} };
+  await stop(0); if (!frames[0]) return; draw(); words(); stage.classList.add('on');
+  await Promise.all([1, 2, 3, 4].map(stop));
+  if (!still) for (let p = 0; p < PACKS; p++) try {
+    const pack = await (await fetch(`frames/pack${p}.json`)).json();
+    await Promise.all(Object.entries(pack).map(async ([n, b]) => { const u = URL.createObjectURL(new Blob([Uint8Array.from(atob(b), c => c.charCodeAt(0))], { type: 'image/webp' })); frames[n] = await load(u); URL.revokeObjectURL(u); }));
+    wake();
+  } catch {}
+  CFG.colors.slice(1).forEach(async ([id]) => { if (!tint[id]) try { tint[id] = await load(`frames/h4_${id}.webp`); } catch {} });
+})();
+</script>
+</body></html>

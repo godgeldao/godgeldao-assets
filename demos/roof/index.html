@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roof layers 3D page</title>
+<meta name="claude:search" content="A sample roofing company page with realistic 3D images. Scrolling lifts the roof off a house in six labeled layers, shows wind damage up close, exposes a wet patch on the wood decking, then rebuilds the roof in a choice of four shingle colors. Also known as an exploded roof view, scrollytelling page or roofing landing page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&display=swap">
+<link rel="preload" as="image" href="frames/h0.webp">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#14202a;--hot:#b83a10}body{font:500 17px/1.5 Archivo,system-ui,sans-serif}h1,h2,.logo{font-stretch:115%;font-weight:800;line-height:1.05;margin:0;letter-spacing:-.012em;text-wrap:balance}h1{font-size:clamp(32px,3.7vw,50px)}h2{font-size:clamp(27px,3vw,40px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:0}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:clip}
+p{margin:14px 0 0;max-width:44ch}a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#stage{position:fixed;inset:0;height:100vh;height:100svh;z-index:1;pointer-events:none;background:var(--bg)}
+#stage img,#stage canvas{position:absolute;inset:0;width:100%;height:100%}#stage img{object-fit:cover;object-position:68% 50%}#stage canvas{opacity:0;transition:opacity .4s}#stage.on canvas{opacity:1}#stage.on img{visibility:hidden}
+#tags span{position:absolute;left:0;top:0;white-space:nowrap;line-height:1;opacity:0}
+main{position:relative;z-index:2}.ch{height:190vh;height:190svh}.ch:first-child{height:150vh;height:150svh}
+.in{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:80px max(5vw,16px) 40px}
+nav{position:absolute;z-index:4;inset:0 0 auto;display:flex;align-items:center;gap:8px 26px;padding:14px max(5vw,16px)}nav a{padding:10px 0;font-weight:600;text-underline-offset:5px}.logo{margin-right:auto;text-decoration:none;font-size:20px}
+#sw{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}#sw button{font-family:inherit;font-size:16px;font-weight:600;min-height:48px;padding:0 16px 0 9px;display:flex;align-items:center;gap:10px;border-radius:10px;border:2px solid transparent;cursor:pointer;color:var(--ink)}#sw button[aria-pressed=true]{border-color:var(--ink)}#sw i{width:30px;height:30px;border-radius:6px;box-shadow:inset 0 0 0 1px #0003}
+.live .in{position:fixed;inset:0;opacity:0;pointer-events:none}.live .in.on *{pointer-events:auto}
+.btn{display:inline-flex;align-items:center;min-height:52px;margin-top:24px;padding:0 24px;border-radius:10px;font-weight:700;font-size:17px;text-decoration:none}
+.home{position:fixed;z-index:9;left:12px;bottom:12px;padding:11px 16px;border-radius:10px;background:#0c1130;color:#fff;font-weight:600;font-size:14px;text-decoration:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+nav{color:#fff;text-shadow:0 1px 10px #0009,0 0 2px #0008}.btn{background:var(--hot);color:#fff}
+.card{background:#fff;padding:30px 32px 32px;border-radius:14px;width:min(32vw,430px);box-shadow:0 18px 50px #0b1a1040}ul{margin:18px 0 0;padding:0;list-style:none;font-weight:600}.card li{padding:9px 0;border-top:1px solid #14202a40}
+#sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#sw button{background:#eef1f2;font-size:15px;line-height:1.2;text-align:left;padding-right:8px}#tags span{font-weight:700;font-size:14px;background:#fff;color:var(--ink);padding:7px 10px;border-radius:7px;box-shadow:0 3px 12px #0003}
+@media(max-aspect-ratio:105/100){#stage img{height:50%;object-position:67% 50%}.in{justify-content:flex-start;padding:50vh 0 0;padding-top:50svh}.card{width:100%;box-shadow:none;background:none;padding:22px 18px}.card p{margin-top:10px;font-size:16px}.card ul{margin-top:12px;font-size:15px}.card li{padding:6px 0}.btn{margin-top:16px}#tags span{font-size:12px;padding:5px 7px}#sw{gap:8px;margin-top:14px}.logo{font-size:17px}nav{gap:8px 16px;font-size:16px}}
+</style></head><body>
+<a class="home" href="../../index.html">Demo by Godgel Dao</a>
+<div id="stage" role="img" aria-label="A house whose roof lifts apart in layers as you scroll"><img src="frames/h0.webp" alt=""><canvas></canvas><div id="tags" aria-hidden="true"></div></div>
+<nav aria-label="Main"><a class="logo" href="#top">Your Roofing Co.</a><a href="#layers">Layers</a><a href="#shingles">Shingles</a><a href="#call">Contact</a></nav>
+<main id="top">
+<section class="ch"><div class="in"><div class="card">
+ <h1>See what’s under your shingles</h1>
+ <p>Most leaks start where you can’t see them. Scroll to lift the roof off and look at every layer.</p>
+ <a class="btn" href="#call">Book a roof check</a>
+</div></div></section>
+<section class="ch" id="layers"><div class="in"><div class="card">
+ <h2>Six layers keep the rain out</h2>
+ <p>The shingles do the visible work. The other five parts help decide how long the roof lasts, so we check all six.</p>
+</div></div></section>
+<section class="ch"><div class="in"><div class="card">
+ <h2>Wind gets under the edges first</h2>
+ <p>A lifted shingle has lost its seal. The next storm can take it off, and then the ones around it.</p>
+ <ul><li>Curled or missing tabs</li><li>Shingle pieces in the yard</li><li>Dark grit in the gutters</li></ul>
+</div></div></section>
+<section class="ch"><div class="in"><div class="card">
+ <h2>Then water reaches the wood</h2>
+ <p>Wet decking goes soft and stops holding nails. Caught early, it can be one sheet of decking. Left alone, it spreads.</p>
+ <ul><li>Brown marks on a ceiling</li><li>A musty smell in the attic</li><li>A dip in the roof line</li></ul>
+</div></div></section>
+<section class="ch" id="shingles"><div class="in"><div class="card">
+ <h2>Try a color on the house</h2>
+ <p>Colors on a screen are approximate. Ask to see a real shingle in daylight before you choose.</p>
+ <div id="sw" role="group" aria-label="Shingle color"></div>
+</div></div></section>
+</main>
+<style>
+#call,footer{position:relative;z-index:3;background:var(--ink);color:#fff}
+#call{padding:clamp(56px,8vw,104px) max(5vw,16px)}
+#call>div{max-width:1240px;margin:auto}
+ol{list-style:none;margin:clamp(26px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
+ol li{border:0!important;border-top:3px solid #e0672f!important;padding:16px 0 0}
+ol h3{margin:0;font-size:24px;font-stretch:115%;line-height:1.15}ol p{font-weight:500;margin-top:8px}
+.ph{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:clamp(28px,4vw,48px)}.ph .btn{margin:0}.ph p{margin:0}
+footer{padding:20px max(5vw,16px) 28px;font-size:15px;border-top:1px solid #ffffff44}footer p{margin:0;max-width:75ch}
+:is(#call) :focus-visible{outline-color:#fff}
+@media(max-width:640px){ol{grid-template-columns:1fr}}
+</style>
+<section id="call"><div>
+ <h2>What happens when you call</h2>
+ <ol><li><h3>We go up and look</h3><p>Photos of every slope, the edges, the vents and the attic side.</p></li><li><h3>You see the photos</h3><p>We walk through what’s fine, what isn’t, and what can wait.</p></li><li><h3>You get one written price</h3><p>Repair or replacement, with the materials listed layer by layer.</p></li></ol>
+ <div class="ph"><a class="btn" href="tel:+15555550142">Call (555) 555-0142</a><p>Mon to Fri, 8 am to 5 pm</p></div>
+</div></section>
+<footer><p>Sample page for a roofing website pitch. The company name, phone number and hours are placeholders.</p></footer>
+
+<script type="module">
+const $ = s => document.querySelector(s), clamp = t => Math.min(1, Math.max(0, t));
+const CFG = {"tall": 0.5, "span": 1.6, "fade": null, "names": ["Ridge vent", "Shingles", "Drip edge", "Underlayment", "Wood decking", "Rafters"], "labels": {"14": [[0.8786, 0.1005], [0.8763, 0.2216], [0.8745, 0.3209], [0.8734, 0.3835], [0.8726, 0.426], [0.8717, 0.471]], "15": [[0.8743, 0.0755], [0.8721, 0.198], [0.8701, 0.3044], [0.8688, 0.3748], [0.8679, 0.4275], [0.8669, 0.4817]], "16": [[0.87, 0.0591], [0.8678, 0.1787], [0.8658, 0.2893], [0.8645, 0.3657], [0.8634, 0.4279], [0.8622, 0.4921]], "17": [[0.8656, 0.0531], [0.8636, 0.1655], [0.8617, 0.277], [0.8602, 0.3573], [0.859, 0.4277], [0.8577, 0.5021]], "18": [[0.8612, 0.0589], [0.8595, 0.1598], [0.8576, 0.2685], [0.8562, 0.3504], [0.8548, 0.4276], [0.8534, 0.5115]], "19": [[0.8569, 0.0746], [0.8554, 0.1623], [0.8537, 0.2648], [0.8523, 0.3459], [0.8509, 0.4279], [0.8493, 0.5204]], "20": [[0.8529, 0.0902], [0.8515, 0.1732], [0.8499, 0.2662], [0.8486, 0.3442], [0.8472, 0.429], [0.8455, 0.5287]], "21": [[0.8491, 0.1046], [0.8478, 0.1863], [0.8463, 0.2728], [0.8451, 0.3455], [0.8437, 0.4311], [0.8419, 0.5364]], "22": [[0.8457, 0.1177], [0.8443, 0.1983], [0.843, 0.2831], [0.8419, 0.3498], [0.8405, 0.4342], [0.8387, 0.5434]], "23": [[0.8426, 0.1296], [0.8413, 0.2091], [0.8399, 0.2927], [0.8389, 0.3566], [0.8375, 0.4382], [0.8357, 0.5497]], "24": [[0.8398, 0.14], [0.8385, 0.2186], [0.8372, 0.3013], [0.8362, 0.3644], [0.8349, 0.443], [0.8331, 0.5552]], "25": [[0.8374, 0.1491], [0.8362, 0.2268], [0.8349, 0.3087], [0.8339, 0.3711], [0.8326, 0.4481], [0.8308, 0.5601]], "26": [[0.8354, 0.1567], [0.8342, 0.2337], [0.8329, 0.3149], [0.8319, 0.3768], [0.8307, 0.4531], [0.8289, 0.5641]], "27": [[0.8338, 0.1627], [0.8326, 0.2392], [0.8313, 0.3198], [0.8303, 0.3812], [0.8292, 0.457], [0.8274, 0.5673]], "28": [[0.8326, 0.1671], [0.8314, 0.2433], [0.8302, 0.3234], [0.8292, 0.3845], [0.828, 0.4599], [0.8263, 0.5696]], "29": [[0.8319, 0.1699], [0.8307, 0.2458], [0.8294, 0.3256], [0.8285, 0.3866], [0.8273, 0.4617], [0.8256, 0.5711]], "30": [[0.8316, 0.1708], [0.8305, 0.2466], [0.8292, 0.3264], [0.8283, 0.3873], [0.8271, 0.4623], [0.8254, 0.5716]], "31": [[0.8323, 0.1699], [0.8311, 0.2459], [0.8298, 0.3259], [0.8288, 0.3869], [0.8276, 0.4621], [0.8259, 0.5716]], "32": [[0.8341, 0.1673], [0.8328, 0.2438], [0.8315, 0.3244], [0.8305, 0.3858], [0.8292, 0.4615], [0.8274, 0.5716]], "33": [[0.837, 0.1629], [0.8357, 0.2404], [0.8343, 0.3219], [0.8332, 0.384], [0.8319, 0.4604], [0.83, 0.5715]], "34": [[0.8411, 0.1568], [0.8396, 0.2356], [0.8381, 0.3184], [0.8369, 0.3814], [0.8355, 0.4589], [0.8334, 0.5714]], "35": [[0.8462, 0.1488], [0.8446, 0.2293], [0.8429, 0.3137], [0.8416, 0.3779], [0.84, 0.4568], [0.8377, 0.5711]], "36": [[0.8525, 0.1389], [0.8507, 0.2215], [0.8488, 0.3079], [0.8473, 0.3736], [0.8455, 0.4549], [0.843, 0.5705]], "37": [[0.8599, 0.1268], [0.8578, 0.2119], [0.8557, 0.3008], [0.854, 0.3681], [0.8519, 0.4537], [0.8491, 0.5695]], "38": [[0.8685, 0.1124], [0.8661, 0.2004], [0.8636, 0.2921], [0.8616, 0.3636], [0.8592, 0.4533], [0.856, 0.5681]], "39": [[0.8784, 0.0953], [0.8756, 0.1868], [0.8726, 0.2822], [0.8702, 0.3616], [0.8674, 0.454], [0.8639, 0.566]], "40": [[0.8896, 0.0752], [0.8863, 0.1707], [0.8826, 0.2758], [0.8796, 0.3626], [0.8764, 0.4557], [0.8727, 0.5633]], "41": [[0.9022, 0.0517], [0.8982, 0.1556], [0.8936, 0.2744], [0.89, 0.3667], [0.8864, 0.4583], [0.8825, 0.5597]], "42": [[0.9164, 0.0256], [0.911, 0.1491], [0.9053, 0.2785], [0.9012, 0.3736], [0.8973, 0.4614], [0.8932, 0.555]], "43": [[0.9317, 0.0093], [0.9247, 0.1515], [0.9179, 0.2876], [0.9132, 0.3829], [0.9092, 0.4647], [0.905, 0.5492]], "44": [[0.9478, 0.0062], [0.9391, 0.1625], [0.9313, 0.3011], [0.9262, 0.3938], [0.922, 0.4675], [0.9179, 0.5421]], "45": [[0.9645, 0.016], [0.9541, 0.181], [0.9455, 0.3178], [0.94, 0.4052], [0.936, 0.469], [0.932, 0.5334]], "46": [[0.9817, 0.0373], [0.9698, 0.2054], [0.9606, 0.3362], [0.9549, 0.4157], [0.9512, 0.4684], [0.9473, 0.5232]]}, "colors": [["charcoal", "Charcoal", "#56585b"], ["wood", "Weathered wood", "#7d6b58"], ["slate", "Slate blue", "#55697d"], ["red", "Barn red", "#84402f"]]};
+const still = matchMedia('(prefers-reduced-motion:reduce)').matches, stage = $('#stage'), cv = $('#stage canvas'), ctx = cv.getContext('2d'), chapters = [...document.querySelectorAll('.ch')];
+const LAST = 120, STEP = 30, frames = {}, tint = {};
+let W, H, dpr, tall, want = 0, shown = 0, last = 0, busy = false, color = null, was = null, mix = 1;
+
+const load = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => (i.decode ? i.decode() : Promise.resolve()).then(() => ok(i), () => ok(i)); i.onerror = no; i.src = src; });
+const PACKS = 6;
+// nearest frame that has arrived, so the page works from the first second
+const near = n => { for (let d = 0; d <= LAST; d++) { if (frames[n - d]) return frames[n - d]; if (frames[n + d]) return frames[n + d]; } };
+function paint(img, a) {
+  if (!img || a <= 0) return;
+  const ih = img.naturalHeight, iw = img.naturalWidth, box = tall ? H * (CFG.short && H < 740 ? CFG.short : CFG.tall) : H, k = Math.max(box / ih, W * (tall ? CFG.span : 1) / iw), w = iw * k, h = ih * k;
+  const x = Math.min(0, Math.max(W - w, W * (tall ? .5 : W / H < 1.6 ? .69 : .675) - w * .675)), y = tall ? 0 : (H - h) * .5;
+  ctx.globalAlpha = a; ctx.drawImage(img, x, y, w, h); ctx.globalAlpha = 1; view = [x, y, w, h];
+}
+let view = [0, 0, 1, 1];
+const BLEND = .55, smoother = t => t * t * (3 - 2 * t);
+function draw() {
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.imageSmoothingQuality = 'high';
+  const f = shown * STEP, a = Math.floor(f + 1e-4), t = smoother(clamp((f - a - .5) / BLEND + .5));
+  if (tall) ctx.clearRect(0, 0, W, H);
+  const put = (n, al) => { if (n === LAST && (color || was)) { paint(was ? tint[was] : near(n), al); if (color !== was) paint(color ? tint[color] : near(n), al * mix); } else paint(near(n), al); };
+  put(Math.min(LAST, a), 1); if (t > .004 && a < LAST) put(a + 1, t);
+  if (tall && CFG.fade) { const b = view[3], g = ctx.createLinearGradient(0, b - 60, 0, b); g.addColorStop(0, CFG.fade + '00'); g.addColorStop(1, CFG.fade); ctx.fillStyle = g; ctx.fillRect(0, b - 60, W, 61); }
+  const on = clamp(1 - Math.abs(shown - 1) * 3.4), i = Math.min(45, Math.max(14, Math.floor(f))), u = clamp(f - i), A = CFG.labels[i], B = CFG.labels[i + 1];
+  tags.forEach((el, n) => { el.style.opacity = on; if (!on) return; const x = view[0] + view[2] * (A[n][0] + (B[n][0] - A[n][0]) * u), y = view[1] + view[3] * (A[n][1] + (B[n][1] - A[n][1]) * u); el.style.transform = `translate(${Math.min(W - el.offsetWidth - 10, x + 6)}px,${y}px) translateY(-50%)`; });
+}
+// text fades in place, so nothing slides across the picture while it moves
+const texts = chapters.map(c => c.querySelector('.in')); document.body.classList.add('live');
+const words = () => texts.forEach((el, i) => { const o = clamp(1.25 - Math.abs(shown - i) * 3.1); el.style.opacity = o; el.classList.toggle('on', o > .6); });
+document.querySelector('main').addEventListener('focusin', e => { const i = texts.findIndex(t => t.contains(e.target)); if (i >= 0 && Math.abs(want - i) > .3) scrollTo({ top: chapters[i].offsetTop + H * .2, behavior: 'instant' }); });
+const tags = CFG.names.map(n => { const s = document.createElement('span'); s.textContent = n; $('#tags').append(s); return s; });
+const wake = () => { if (!busy) { busy = true; requestAnimationFrame(tick); } };
+function tick(now) {
+  busy = false; const dt = Math.min(.05, (now - last) / 1000 || .016); last = now;
+  const goal = still ? Math.round(want) : Math.round(want * STEP) / STEP; shown = still ? goal : shown + (goal - shown) * (1 - Math.exp(-6.5 * dt));
+  if (Math.abs(goal - shown) < .0006) shown = goal;
+  if (mix < 1) { mix = still ? 1 : Math.min(1, mix + dt / .45); if (mix === 1) was = color; }
+  draw(); words(); if (shown !== goal || mix < 1) wake();
+}
+function scrolled() { let n = 0; for (let i = 1; i < chapters.length; i++) n += clamp((scrollY - chapters[i].offsetTop + H) / (H * .97)); want = n; wake(); }
+function size() { W = stage.clientWidth; H = stage.clientHeight; tall = W / H < 1.05; dpr = Math.min(devicePixelRatio || 1, 2); cv.width = W * dpr; cv.height = H * dpr; scrolled(); wake(); }
+const ro = new ResizeObserver(size); ro.observe(stage); addEventListener('scroll', scrolled, { passive: true });
+
+$('#sw').innerHTML = CFG.colors.map(([id, n, c], i) => `<button type="button" id="c-${id}" aria-pressed="${!i}"><i style="background:${c}"></i>${n}</button>`).join('');
+$('#sw').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return; [...$('#sw').children].forEach(x => x.setAttribute('aria-pressed', x === b));
+  const id = b.id.slice(2), next = id === CFG.colors[0][0] ? null : id;
+  if (next && !tint[next]) { try { tint[next] = await load(`frames/h4_${next}.webp`); } catch { return; } }
+  if (b.getAttribute('aria-pressed') !== 'true' || next === color) return;
+  was = color; color = next; mix = 0; wake();
+});
+// the sharp stops first, then the motion in packs: a rough pass, then finer and finer
+(async () => {
+  const stop = async k => { try { frames[k * STEP] = await load(`frames/h${k}.webp`); wake(); } catch {} };
+  await stop(0); if (!frames[0]) return; draw(); words(); stage.classList.add('on');
+  await Promise.all([1, 2, 3, 4].map(stop));
+  if (!still) for (let p = 0; p < PACKS; p++) try {
+    const pack = await (await fetch(`frames/pack${p}.json`)).json();
+    await Promise.all(Object.entries(pack).map(async ([n, b]) => { const u = URL.createObjectURL(new Blob([Uint8Array.from(atob(b), c => c.charCodeAt(0))], { type: 'image/webp' })); frames[n] = await load(u); URL.revokeObjectURL(u); }));
+    wake();
+  } catch {}
+  CFG.colors.slice(1).forEach(async ([id]) => { if (!tint[id]) try { tint[id] = await load(`frames/h4_${id}.webp`); } catch {} });
+})();
+</script>
+</body></html>

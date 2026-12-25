@@ -29,6 +29,7 @@ nav .btn{min-height:44px;padding:0 18px;border-radius:12px;font-weight:600;font-
 #calm{position:fixed;z-index:8;right:14px;bottom:14px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid #ffffff4d;background:#151c4b;color:#fff;font:500 14px Poppins,system-ui,sans-serif;cursor:pointer}
 #stage{position:fixed;inset:0;height:100vh;height:100svh;z-index:1;pointer-events:none}
 #stage canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}#stage.on canvas{opacity:1}
+#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%;opacity:0;transition:opacity .5s}#stage img.on{opacity:1}#stage.on img{opacity:0}
 main{position:relative;z-index:2}
 .ch{height:165vh;height:165svh}.ch:first-child{height:135vh;height:135svh}
 .in{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:80px 40px}
@@ -42,7 +43,7 @@ h1 span{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.
 <a class="skip" href="#services">Skip the 3D intro</a>
 <nav aria-label="Main"><a href="#top">Godgel Dao</a><a class="opt" href="#cases">Case studies</a><a class="opt" href="#services">Services</a><a href="#work">Work</a><a class="opt" href="#faq">FAQ</a><a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0b1Eyd9i-HXs9a_0j1jrLZDS46tK4-l17BQEqqxGUTlOzfEZy8nhDWP8Y2xCqoFUOrod4SR8BT">Book a call</a></nav>
 <button id="calm" type="button" aria-pressed="false">Pause motion</button>
-<div id="stage" aria-hidden="true"></div>
+<div id="stage" aria-hidden="true"><picture><source media="(max-aspect-ratio:105/100)" srcset="media/line-0-tall.webp"><img src="media/line-0.webp" alt="" class=on></picture><picture><source media="(max-aspect-ratio:105/100)" srcset="media/line-1-tall.webp"><img src="media/line-1.webp" alt="" loading=lazy></picture><picture><source media="(max-aspect-ratio:105/100)" srcset="media/line-2-tall.webp"><img src="media/line-2.webp" alt="" loading=lazy></picture><picture><source media="(max-aspect-ratio:105/100)" srcset="media/line-3-tall.webp"><img src="media/line-3.webp" alt="" loading=lazy></picture><picture><source media="(max-aspect-ratio:105/100)" srcset="media/line-4-tall.webp"><img src="media/line-4.webp" alt="" loading=lazy></picture></div>
 <main id="top">
 <section class="ch"><div class="in pad">
  <h1 id="head" aria-label="I build systems that turn leads into booked calls">I build systems that turn leads into booked calls</h1>
@@ -295,7 +296,13 @@ async function start() {
   // draw only while the 3D part is on screen
   const on = new IntersectionObserver(([e]) => { live = e.isIntersecting && !calm.matches; if (live && !raf) raf = requestAnimationFrame(frame); }); on.observe(main);
 }
-const go = () => start().catch(e => console.warn('3D unavailable', e));
+// browsers without 3D support get still pictures of the same five steps
+function stills() {
+  const pics = [...document.querySelectorAll('#stage img')], ch = [...document.querySelectorAll('.ch')]; pics.forEach(p => p.loading = 'eager');
+  const pick = () => { let n = 0; for (let i = 1; i < ch.length; i++) if (scrollY > ch[i].offsetTop - innerHeight * .5) n = i; pics.forEach((p, i) => p.classList.toggle('on', i === n)); };
+  addEventListener('scroll', pick, { passive: true }); pick();
+}
+const go = () => start().catch(e => { console.warn('3D unavailable, showing stills', e); stills(); });
 document.readyState === 'complete' ? go() : addEventListener('load', go);
 </script>
 </body></html>
